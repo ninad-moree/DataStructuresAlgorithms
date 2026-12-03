@@ -12,6 +12,8 @@
     Thus, the minimum absolute difference is 2.
 */
 
+//  check
+
 #include<bits/stdc++.h>
 using namespace std;
 
